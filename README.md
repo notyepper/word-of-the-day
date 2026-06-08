@@ -29,7 +29,7 @@ A vocabulary learning app that gives you a new word every 12 hours, tracks what 
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) 18+
+- [Node.js](https://nodejs.org/) 
 
 ### Install and run
 
