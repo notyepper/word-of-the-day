@@ -2,7 +2,7 @@
 
 A vocabulary learning app that gives you a new word every 12 hours, tracks what you've learned, and quizzes you to help you remember.
 
-**Live repo:** https://github.com/notyepper/word-of-the-day
+
 
 ## Features
 
